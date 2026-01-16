@@ -1,0 +1,159 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Dot Net\\OOP\\LibrarySystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{45C6600D-9396-4114-8B8A-45E69D1E853B}|LibrarySystem\\LibrarySystem.csproj|d:\\dot net\\oop\\librarysystem\\librarysystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45C6600D-9396-4114-8B8A-45E69D1E853B}|LibrarySystem\\LibrarySystem.csproj|solutionrelative:librarysystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45C6600D-9396-4114-8B8A-45E69D1E853B}|LibrarySystem\\LibrarySystem.csproj|d:\\dot net\\oop\\librarysystem\\librarysystem\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45C6600D-9396-4114-8B8A-45E69D1E853B}|LibrarySystem\\LibrarySystem.csproj|solutionrelative:librarysystem\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45C6600D-9396-4114-8B8A-45E69D1E853B}|LibrarySystem\\LibrarySystem.csproj|d:\\dot net\\oop\\librarysystem\\librarysystem\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45C6600D-9396-4114-8B8A-45E69D1E853B}|LibrarySystem\\LibrarySystem.csproj|solutionrelative:librarysystem\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45C6600D-9396-4114-8B8A-45E69D1E853B}|LibrarySystem\\LibrarySystem.csproj|d:\\dot net\\oop\\librarysystem\\librarysystem\\libraryuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45C6600D-9396-4114-8B8A-45E69D1E853B}|LibrarySystem\\LibrarySystem.csproj|solutionrelative:librarysystem\\libraryuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45C6600D-9396-4114-8B8A-45E69D1E853B}|LibrarySystem\\LibrarySystem.csproj|d:\\dot net\\oop\\librarysystem\\librarysystem\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45C6600D-9396-4114-8B8A-45E69D1E853B}|LibrarySystem\\LibrarySystem.csproj|solutionrelative:librarysystem\\library.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45C6600D-9396-4114-8B8A-45E69D1E853B}|LibrarySystem\\LibrarySystem.csproj|d:\\dot net\\oop\\librarysystem\\librarysystem\\librarian.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45C6600D-9396-4114-8B8A-45E69D1E853B}|LibrarySystem\\LibrarySystem.csproj|solutionrelative:librarysystem\\librarian.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45C6600D-9396-4114-8B8A-45E69D1E853B}|LibrarySystem\\LibrarySystem.csproj|d:\\dot net\\oop\\librarysystem\\librarysystem\\librarycard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45C6600D-9396-4114-8B8A-45E69D1E853B}|LibrarySystem\\LibrarySystem.csproj|solutionrelative:librarysystem\\librarycard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 341,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{ca8cc5c7-0231-406a-95cd-aa5ed6ac0190}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LibraryCard.cs",
+              "DocumentMoniker": "D:\\Dot Net\\OOP\\LibrarySystem\\LibrarySystem\\LibraryCard.cs",
+              "RelativeDocumentMoniker": "LibrarySystem\\LibraryCard.cs",
+              "ToolTip": "D:\\Dot Net\\OOP\\LibrarySystem\\LibrarySystem\\LibraryCard.cs",
+              "RelativeToolTip": "LibrarySystem\\LibraryCard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T10:49:06.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Librarian.cs",
+              "DocumentMoniker": "D:\\Dot Net\\OOP\\LibrarySystem\\LibrarySystem\\Librarian.cs",
+              "RelativeDocumentMoniker": "LibrarySystem\\Librarian.cs",
+              "ToolTip": "D:\\Dot Net\\OOP\\LibrarySystem\\LibrarySystem\\Librarian.cs",
+              "RelativeToolTip": "LibrarySystem\\Librarian.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T10:48:22.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Dot Net\\OOP\\LibrarySystem\\LibrarySystem\\User.cs",
+              "RelativeDocumentMoniker": "LibrarySystem\\User.cs",
+              "ToolTip": "D:\\Dot Net\\OOP\\LibrarySystem\\LibrarySystem\\User.cs",
+              "RelativeToolTip": "LibrarySystem\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T10:48:00.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Library.cs",
+              "DocumentMoniker": "D:\\Dot Net\\OOP\\LibrarySystem\\LibrarySystem\\Library.cs",
+              "RelativeDocumentMoniker": "LibrarySystem\\Library.cs",
+              "ToolTip": "D:\\Dot Net\\OOP\\LibrarySystem\\LibrarySystem\\Library.cs",
+              "RelativeToolTip": "LibrarySystem\\Library.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwDYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T10:47:52.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LibraryUser.cs",
+              "DocumentMoniker": "D:\\Dot Net\\OOP\\LibrarySystem\\LibrarySystem\\LibraryUser.cs",
+              "RelativeDocumentMoniker": "LibrarySystem\\LibraryUser.cs",
+              "ToolTip": "D:\\Dot Net\\OOP\\LibrarySystem\\LibrarySystem\\LibraryUser.cs",
+              "RelativeToolTip": "LibrarySystem\\LibraryUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T10:48:36.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Book.cs",
+              "DocumentMoniker": "D:\\Dot Net\\OOP\\LibrarySystem\\LibrarySystem\\Book.cs",
+              "RelativeDocumentMoniker": "LibrarySystem\\Book.cs",
+              "ToolTip": "D:\\Dot Net\\OOP\\LibrarySystem\\LibrarySystem\\Book.cs",
+              "RelativeToolTip": "LibrarySystem\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T10:48:50.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Dot Net\\OOP\\LibrarySystem\\LibrarySystem\\Program.cs",
+              "RelativeDocumentMoniker": "LibrarySystem\\Program.cs",
+              "ToolTip": "D:\\Dot Net\\OOP\\LibrarySystem\\LibrarySystem\\Program.cs",
+              "RelativeToolTip": "LibrarySystem\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-15T10:47:26.901Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
